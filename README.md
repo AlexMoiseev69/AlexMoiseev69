@@ -1,8 +1,13 @@
-- 👋 Hi, I’m Alexander
-- 👀 I’m interested in Maps/Web/Graphics/DataVis
-- 🌱 I’m currently learning Design
+# Hi, I'm Alex 👋
 
-<!---
-AlexMoiseev69/AlexMoiseev69 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Software engineer based in Berlin.
+
+Building AI and developer platforms @ JetBrains. Previously @ Zalando.
+
+Kotlin · Distributed Systems · AI Agents · Developer Experience
+
+Curious by nature. Always building, learning, and experimenting.
+
+⚽ Football · 🎾 Padel · ♟️ Chess
+
+[LinkedIn](https://www.linkedin.com/in/alexmoiseev69/)
